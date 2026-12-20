@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12223c">
+  <meta name="description" content="DSA Business Command Center. January 2027 synthetic management dashboard.">
+  <title>DSA Business Command Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="DSA Business Command Center"><div class="logo">D<span></span></div><div><strong>DSA <span>360</span></strong><small>COMMAND CENTER</small></div></a>
+      <div class="workspace"><span class="workspace-icon">DO</span><div><strong>Demo DSA</strong><small>Odisha Office</small></div><span class="demo-dot" title="Demo data"></span></div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav id="navigation" aria-label="Dashboard sections"></nav>
+      <div class="sidebar-bottom">
+        <div class="side-note"><span class="demo-dot"></span><div><strong>Demo workspace</strong><small>January 2027 data</small></div></div>
+        <div class="profile"><div class="avatar">PA</div><div><strong>Partner Admin</strong><small>Management view</small></div></div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div class="breadcrumbs"><button class="icon-btn mobile-menu" id="menu-btn" aria-label="Open navigation">☰</button><span class="breadcrumb-home">Business Intelligence</span><span class="breadcrumb-slash">/</span><strong id="breadcrumb">Executive overview</strong></div>
+        <div class="top-actions"><span class="pill demo-pill"><i></i> DEMO DATA</span><button class="icon-btn" id="alerts-btn" aria-label="View alerts" title="View alerts">♧<span class="alert-dot"></span></button><button class="icon-btn" id="export-top" aria-label="Export current dashboard" title="Export CSV">⤓</button><span class="avatar header-avatar">PA</span></div>
+      </header>
+      <div class="page">
+        <section class="heading-row"><div><div class="eyebrow" id="page-eyebrow">PERFORMANCE INTELLIGENCE</div><h1 id="page-title">Executive overview</h1><p id="page-subtitle">Your business at a glance, from lead generation to operating result.</p></div><button class="primary" id="export-main"><span>⤓</span> Export report</button></section>
+        <section class="toolbar" aria-label="Dashboard filters">
+          <div class="filter-group"><label for="period">Reporting period</label><select id="period"><option value="month">January 2027</option><option value="w1">1–7 January</option><option value="w2">8–14 January</option><option value="w3">15–21 January</option><option value="w4">22–31 January</option><option value="custom">Custom range</option></select></div>
+          <div class="filter-group custom-filter" hidden><label for="date-from">From</label><input id="date-from" type="date" min="2027-01-01" max="2027-01-31" value="2027-01-01"></div>
+          <div class="filter-group custom-filter" hidden><label for="date-to">To / as of</label><input id="date-to" type="date" min="2027-01-01" max="2027-01-31" value="2027-01-31"></div>
+          <div class="filter-group"><label for="owner">Executive</label><select id="owner"><option value="all">All executives</option><option value="EXEC-01">Executive 01</option><option value="EXEC-02">Executive 02</option></select></div>
+          <div class="filter-group"><label for="office">Office</label><select id="office"><option>Odisha Office</option></select></div>
+          <div class="asof"><span class="small-label">SNAPSHOT</span><strong id="asof">31 Jan 2027</strong><span class="small-label">FY 2026–27</span></div>
+        </section>
+        <div id="data-warning" class="data-warning" hidden></div>
+        <section id="content" aria-live="polite"><div class="loading">Loading synthetic business data…</div></section>
+        <footer>DSA 360 <span>•</span> Illustrative data only. Amounts in INR. Not connected to live lenders or accounting systems.</footer>
+      </div>
+    </main>
+  </div>
+  <div id="overlay" class="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-head"><div><div class="eyebrow">DETAIL VIEW</div><h2 id="drawer-title">Details</h2><p id="drawer-description"></p></div><button class="icon-btn" id="drawer-close" aria-label="Close details">×</button></div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+  <div id="toast" role="status" hidden></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
